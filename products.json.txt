@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "name_ar": "Ultra",
+    "name_en": "Ultra",
+    "price": 1049.90,
+    "category": "monthly-lenses",
+    "img": "https://via.placeholder.com/200?text=Ultra"
+  },
+  {
+    "id": 2,
+    "name_ar": "Ultra 1 Day",
+    "name_en": "Ultra 1 Day",
+    "price": 1199.90,
+    "category": "daily-lenses",
+    "img": "https://via.placeholder.com/200?text=Ultra+1+Day"
+  },
+  {
+    "id": 3,
+    "name_ar": "Acuvue Oasys Max 1-Day",
+    "name_en": "Acuvue Oasys Max 1-Day",
+    "price": 1399.90,
+    "category": "daily-lenses",
+    "img": "https://via.placeholder.com/200?text=Acuvue+Oasys+Max+1-Day"
+  },
+  {
+    "id": 4,
+    "name_ar": "Acuvue Oasys 1-Day",
+    "name_en": "Acuvue Oasys 1-Day",
+    "price": 1199.90,
+    "category": "daily-lenses",
+    "img": "https://via.placeholder.com/200?text=Acuvue+Oasys+1-Day"
+  },
+  {
+    "id": 5,
+    "name_ar": "Precision 1",
+    "name_en": "Precision 1",
+    "price": 1199.90,
+    "category": "daily-lenses",
+    "img": "https://via.placeholder.com/200?text=Precision+1"
+  },
+  {
+    "id": 6,
+    "name_ar": "Dailies Total 1",
+    "name_en": "Dailies Total 1",
+    "price": 1629.90,
+    "category": "daily-lenses",
+    "img": "https://via.placeholder.com/200?text=Dailies+Total+1"
+  },
+  {
+    "id": 7,
+    "name_ar": "Biotrue ONEday 30-Pack",
+    "name_en": "Biotrue ONEday 30-Pack",
+    "price": 999.90,
+    "category": "daily-lenses",
+    "img": "https://via.placeholder.com/200?text=Biotrue+ONEday"
+  },
+  {
+    "id": 8,
+    "name_ar": "Biofinity Toric",
+    "name_en": "Biofinity Toric",
+    "price": 1799.90,
+    "category": "toric-lenses",
+    "img": "https://via.placeholder.com/200?text=Biofinity+Toric"
+  },
+  {
+    "id": 9,
+    "name_ar": "Biofinity Toric XR",
+    "name_en": "Biofinity Toric XR",
+    "price": 1799.90,
+    "category": "toric-lenses",
+    "img": "https://via.placeholder.com/200?text=Biofinity+Toric+XR"
+  },
+  {
+    "id": 10,
+    "name_ar": "Contact LIFE Toric",
+    "name_en": "Contact LIFE Toric",
+    "price": 2199.90,
+    "category": "toric-lenses",
+    "img": "https://via.placeholder.com/200?text=Contact+LIFE+Toric"
+  },
+  {
+    "id": 11,
+    "name_ar": "Biotrue 300 ml Solution",
+    "name_en": "Biotrue 300 ml Solution",
+    "price": 449.90,
+    "category": "lens-care",
+    "img": "https://via.placeholder.com/200?text=Biotrue+300ml"
+  },
+  {
+    "id": 12,
+    "name_ar": "RENU ADVANCED 360 ml",
+    "name_en": "RENU ADVANCED 360 ml",
+    "price": 419.90,
+    "category": "lens-care",
+    "img": "https://via.placeholder.com/200?text=RENU+ADVANCED+360ml"
+  },
+  {
+    "id": 13,
+    "name_ar": "Air Optix Plus HydraGlyde Set",
+    "name_en": "Air Optix Plus HydraGlyde Combo Set",
+    "price": 2029.90,
+    "category": "combo-sets",
+    "img": "https://via.placeholder.com/200?text=Air+Optix+HydraGlyde+Set"
+  }
+]

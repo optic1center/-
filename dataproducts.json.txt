@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name_ar": "عدسات Acuvue Oasys Max 1-Day",
+    "name_en": "Acuvue Oasys Max 1-Day",
+    "price": 1399.90,
+    "category": "contact-lenses",
+    "img": "https://via.placeholder.com/200?text=Acuvue+Oasys+Max"
+  },
+  {
+    "id": 2,
+    "name_ar": "Air Optix Colors (ملونة)",
+    "name_en": "Air Optix Colors",
+    "price": 889.90,
+    "category": "colored-lenses",
+    "img": "https://via.placeholder.com/200?text=Air+Optix+Colors"
+  },
+  {
+    "id": 3,
+    "name_ar": "محلول Acuvue RevitaLens 360ml",
+    "name_en": "Acuvue RevitaLens 360ml",
+    "price": 339.90,
+    "category": "lens-care",
+    "img": "https://via.placeholder.com/200?text=RevitaLens"
+  },
+  {
+    "id": 4,
+    "name_ar": "قطرة عين BioTrue 10ml",
+    "name_en": "BioTrue Eye Drops 10ml",
+    "price": 509.90,
+    "category": "eye-drops",
+    "img": "https://via.placeholder.com/200?text=BioTrue+Eye+Drops"
+  },
+  {
+    "id": 5,
+    "name_ar": "نظارات شمسية MR X SS101",
+    "name_en": "MR X Sunglasses SS101",
+    "price": 1299.90,
+    "category": "sun-glasses",
+    "img": "https://via.placeholder.com/200?text=Sunglasses"
+  }
+]
